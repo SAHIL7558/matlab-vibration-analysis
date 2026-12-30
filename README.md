@@ -24,9 +24,9 @@ The damping coefficient is calculated from the damping ratio using $c=2\zeta\sqr
 
 1. Calculate the analytical steady-state frequency response:
    
-   $$
-   X(\omega)=\frac{F_0}{\sqrt{(k-m\omega^2)^2+(c\omega)^2}}
-   $$
+```math
+X(\omega)=\frac{F_0}{\sqrt{(k-m\omega^2)^2+(c\omega)^2}}
+```
 
 2. Compare five damping ratios and determine the peak displacement within the operating range.
 3. Select the lowest tested damping ratio that meets the displacement requirement.
